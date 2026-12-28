@@ -4,5 +4,5 @@ terraform {
 }
 
 output "welcome_message" {
-  value = "Hello Students! My first Terraform project is on GitHub."
+value = "I have successfully updated my Terraform code!"
 }
